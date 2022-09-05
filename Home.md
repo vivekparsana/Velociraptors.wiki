@@ -1,5 +1,5 @@
 Welcome to the Velociraptors wiki!
-[Photos of the whole journey](https://photos.app.goo.gl/DtHRfzA1fKC9Dh447)
+## [Photos of the whole journey](https://photos.app.goo.gl/DtHRfzA1fKC9Dh447)
 ## Brief Summary about our bot - 
 ### We added a turtleSim-like function in our bot means we added four buttons to our remote control square, circle, eight, and star. By clicking any one of them, bot follows the respective path and complete shape. We also create a design that covers our electrical circuit which we add in our google photos. At any time when bot topples, our circuit remains safe and it helps us in many aspects. All trial runs are done by our bot and our bot topples much time on the path by conveners but it neither harms our circuit. We also add spacers between esp32, l293d, and bot structure because it always insulates and looks good.
 ## Motivation for the idea and XLR* journey - 
